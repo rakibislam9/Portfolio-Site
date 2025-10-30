@@ -1,0 +1,7 @@
+.banner-images{
+    margin-top: -5px;
+}
+
+.shadow-custom {
+        box-shadow: 0 4px 20px rgba(108, 117, 125, 0.5); /* secondary color shadow */
+}

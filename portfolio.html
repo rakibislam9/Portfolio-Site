@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+<!-- font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==">
+    
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="portfolio.css">
+
+</head>
+<body class="bg-dark">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="Images/Logo.png" alt="Logo" style="width: 50px; height: 50px;">
+            </a>
+
+            <!-- Navbar Toggler Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Menu -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                <a class="nav-link active text-white" href="#">Home</a>
+                <a class="nav-link text-white" href="#">Portfolio</a>
+                <a class="nav-link text-white" href="#">Skills</a>
+                <a class="nav-link text-white" href="#">About</a>
+                <a href="Images/Emon Ahmed Resume.pdf" download class="btn btn-primary ms-lg-3 mt-2 mt-lg-0">
+                    Resume <i class="fa-solid fa-download"></i>
+                </a>
+                </div>
+            </div>
+            </div>
+        </nav>
+
+        <div class="container mt-5 d-flex flex-column-reverse flex-lg-row justify-content-between align-items-center text-center text-lg-start">
+    
+            <!-- Left Side Text Section -->
+            <div class="mt-5">
+                <h1 class="fw-bold text-info">HI!</h1>
+                <h1 class="fw-bold text-info">I'M RAKIB ISLAM</h1>
+                <h4 class="text-white fw-bold">
+                    Web Developer || React Developer || Programmer
+                </h4>
+
+                <p class="text-white mt-4">
+                    Throughout my learning journey, I've gained a solid understanding of web development technologies such as 
+                    HTML, CSS, Bootstrap, Tailwind, JavaScript, React, Node.js, and MongoDB. <br>
+                    With experience in both front-end and back-end development, I also have a strong foundation in data structures and algorithms.
+                </p>
+
+                <div class="mt-4">
+                    <a href="https://github.com/rakibislam9" target="_blank"><i class="fa-brands fa-github fs-1 p-2"></i></a>
+                    <a href="https://www.linkedin.com/in/rakibislam9/" target="_blank"><i class="fa-brands fa-linkedin fs-1 p-3"></i></a>
+                    <a href="https://www.youtube.com/@vetikbros" target="_blank"><i class="fa-brands fa-youtube fs-1 p-3"></i></a>
+                    <a href="Images/Emon Ahmed Resume.pdf" download class="btn btn-primary ms-lg-3 mt-3 mt-lg-0">
+                        Resume <i class="fa-solid fa-download"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side Image Section -->
+            <div class="banner-images mb-4 mb-lg-0">
+                <img src="Images/_DSC0017-removebg-preview.png" alt="Rakib Image" class="img-fluid" style="max-width: 400px;">
+            </div>
+        </div>
+
+    </header>
+
+
+    <main>
+        <div class="mt-5">
+            <h1 class="text-white tw-bold text-center">Portfolio</h1>
+        </div>
+
+        <!-- Project Box Section -->
+        <section class="container my-5">
+        <div class="project-view shadow-lg rounded-4 p-4 p-lg-5 bg-dark d-flex flex-column flex-lg-row align-items-center gap-4">
+            
+            <!-- Carousel Section -->
+            <div class="carousel-box w-100 w-lg-50">
+            <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="Images/Frame 2147228090.png" class="d-block w-100 rounded-3" alt="Project Image 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="Images/Group 48095462 1.png" class="d-block w-100 rounded-3" alt="Project Image 2">
+                </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+            </div>
+
+            <!-- Text Section -->
+            <div class="project-info text-center text-lg-start text-white">
+            <h1 class="fw-bold text-info-emphasis">FileWiseley Project
+                <a href=""><i class="fa-brands fa-codepen"></i></a>
+            </h1>
+            
+
+            <p class="mt-3">
+                This is a Travel Service Agency website. Users can log in via Facebook, Google, or create a new account 
+                to access services and choose the vehicle they prefer.
+            </p>
+
+            <p>
+                Users can view their current location, and Firebase Authentication is implemented for login options 
+                (Google, Facebook, GitHub).
+            </p>
+
+            <div class="mt-3">
+                <button class="btn btn-secondary rounded-2 m-1 px-3">React</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Firebase</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">HTML</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">CSS</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Node</button>
+            </div>
+            </div>
+
+        </div>
+    </section>
+
+     <!-- Project Box Section -->
+        <section class="container my-5">
+        <div class="project-view shadow-lg rounded-4 p-4 p-lg-5 bg-dark d-flex flex-column flex-lg-row align-items-center gap-4">
+            
+            <!-- Carousel Section -->
+            <div class="carousel-box w-100 w-lg-50">
+            <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="Images/Rectangle 1.png" class="d-block w-100 rounded-3" alt="Project Image 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="Images/Rectangle 4 (1).png" class="d-block w-100 rounded-3" alt="Project Image 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="Images/Rectangle 4.png" class="d-block w-100 rounded-3" alt="Project Image 2">
+                </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+            </div>
+
+            <!-- Text Section -->
+            <div class="project-info text-center text-lg-start text-white">
+            <h1 class="fw-bold text-info-emphasis">Hockey's Project
+                <a href=""><i class="fa-brands fa-codepen"></i></a>
+            </h1>
+            
+
+            <p class="mt-3">
+                This is a Travel Service Agency website. Users can log in via Facebook, Google, or create a new account 
+                to access services and choose the vehicle they prefer.
+            </p>
+
+            <p>
+                Users can view their current location, and Firebase Authentication is implemented for login options 
+                (Google, Facebook, GitHub).
+            </p>
+
+            <div class="mt-3">
+                <button class="btn btn-secondary rounded-2 m-1 px-3">React</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Firebase</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">HTML</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">CSS</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Node</button>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <div
+            class="d-flex flex-column flex-lg-row justify-content-between align-items-start gap-5 shadow-lg p-4 rounded-4 bg-dark"
+        >
+            <!-- Left Column (Expertise Section) -->
+            <div class="w-100">
+            <h1 class="text-white fw-bold">Expertise:</h1>
+            <div class="mt-3">
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Python</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Django</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">HTML</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">CSS</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Rest</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Bootstrap</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">MySQL</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Tailwind</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">JavaScript</button>
+            </div>
+
+            <h1 class="text-white fw-bold mt-4">Comfortable:</h1>
+            <div class="mt-3">
+                <button class="btn btn-secondary rounded-2 m-1 px-3">SQL</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Django</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Redux</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">AWS</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Docker</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">TypeScript</button>
+            </div>
+
+            <h1 class="text-white fw-bold mt-4">Familiar:</h1>
+            <div class="mt-3">
+                <button class="btn btn-secondary rounded-2 m-1 px-3">C</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">C++</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Python</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Spring Boot</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Networking</button>
+            </div>
+
+            <h1 class="text-white fw-bold mt-4">Tools:</h1>
+            <div class="mt-3">
+                <button class="btn btn-secondary rounded-2 m-1 px-3">VS Code</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">JIRA</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">Git</button>
+                <button class="btn btn-secondary rounded-2 m-1 px-3">GitHub</button>
+            </div>
+            </div>
+
+            <!-- Right Column (Education Section) -->
+            <div class="w-100 text-center text-lg-midil mt-5 mt-lg-0">
+            <h1 class="text-info fs-1 fw-bold mt-5">My Education</h1>
+            <h4 class="text-white">Diploma in Computer Science</h4>
+            <h5 class="text-white">RIMT (Mymensingh Modhobarera)</h5>
+            <p class="text-white">2021–2026</p>
+            </div>
+        </div>
+        </section>
+
+
+
+        <div>
+            <h1 class="text-center text-white fw-bold">Contact with Me</h1>
+        </div>
+
+        <div class="container my-5 d-flex justify-content-center">
+            <div class="p-5 bg-dark rounded shadow-custom w-50" style="max-width: 1425px;">
+                <div class="form-floating mb-3">
+                    <input type="text" class="form-control" id="floatingName" placeholder="Enter Your Name">
+                    <label for="floatingName">Enter Your Name</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                    <label for="floatingInput">Email address</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <textarea class="form-control" placeholder="Type here Message" id="floatingTextarea"></textarea>
+                    <label for="floatingTextarea">Type here Message</label>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary">Send</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="text-center">
+            <div class="p-5 bg-dark rounded shadow-custom w-100">
+            <p class="text-white">Copyright <i class="fa-regular fa-copyright"></i> 2025| Rakib Islam</P>           
+            <h5 class="text-white">Mymensingh, Bangladesh</h5>
+            <a href="https://github.com/rakibislam9" target="_blank"><i class="fa-brands fa-github fs-1 p-2"></i></a>
+            <a href="https://www.linkedin.com/in/rakibislam9/" target="_blank"><i class="fa-brands fa-linkedin fs-1 p-3"></i></a>
+            <a href="https://www.youtube.com/@vetikbros" target="_blank"><i class="fa-brands fa-youtube fs-1 p-3"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.js"></script>
+
+</body>
+</html>
